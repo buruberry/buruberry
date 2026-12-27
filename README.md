@@ -31,3 +31,7 @@ Independent developer. Learning languages while coding, and enjoying exploring o
 ---
 
 <p align="center"><sub>Created by buruberry.</sub></p>
+
+<!--使用协议：若您喜欢本介绍页的排版设计，想要直接使用，请在文件最后注释中添加我的ID与GitHub主页地址，如下一行所示。-->
+<!--文章排版二改来自 @buruberry https://github.com/buruberry (请勿删除本行)-->
+<!--文章排版灵感来源 @CarmJos https://github.com/CarmJos (请勿删除本行)-->
